@@ -1,6 +1,6 @@
 # edu-workspace
 
-教材/教辅 PDF 后台动态扫描导入、REST API 管理、前端 React + Zustand 可视化阅读、Canvas 批注与错题裁剪归类系统。
+教材/教辅 PDF 后台动态扫描导入、REST API 管理、前端 React + Zustand 可视化阅读、Canvas 批注与错题裁剪归类系统，并包含英语听力、日语学习等学习模块。
 
 ## 架构
 
@@ -263,3 +263,8 @@ BOOK_SOURCE_ROOT="/path/to/pdf-root" COPY_CONCURRENCY=8 node scripts/backfill-so
 - **书籍管理**：REST API 管理书籍、目录、页面图片
 - **阅读批注**：左侧目录树导航、中间高清图、Canvas 批注（笔记/高亮/错题裁剪）
 - **错题本**：裁剪错题入库、按学科/标签分类、复习状态管理
+- **英语听力学习**：教材与课程库、分句音频/字幕练习、词典查词、听写打字、错句复习与学习记录
+- **日语学习**：课程学习、词汇/语法练习与间隔重复复习
+- **其他学习工具**：独立打字练习模块
+
+英语听力模块的覆盖评估、界面差异和后续功能路线见[英语学习模块设计与路线图](./markdown/english-learning-design-and-roadmap.md)，待办清单见[英语学习模块 TODO](./markdown/english-learning-todo.md)。
