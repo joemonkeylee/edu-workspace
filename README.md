@@ -266,5 +266,6 @@ BOOK_SOURCE_ROOT="/path/to/pdf-root" COPY_CONCURRENCY=8 node scripts/backfill-so
 - **英语听力学习**：教材与课程库、分句音频/字幕练习、词典查词、听写打字、错句复习与学习记录
 - **日语学习**：课程学习、词汇/语法练习与间隔重复复习
 - **其他学习工具**：独立打字练习模块
+- **数据库备份**：管理员可创建、上传、下载、还原和删除数据库备份，支持多数据库连接、远程资源存储和定时备份
 
 英语听力模块的覆盖评估、界面差异和后续功能路线见[英语学习模块设计与路线图](./markdown/english-learning-design-and-roadmap.md)，待办清单见[英语学习模块 TODO](./markdown/english-learning-todo.md)。

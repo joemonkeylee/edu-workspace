@@ -1,4 +1,23 @@
-# MySQL 数据库备份/还原功能方案
+# MySQL 数据库备份/还原功能说明（已落地）
+
+> 状态：已实现并可在管理员后台使用。本文保留了最初的设计决策，并在末尾补充当前实现与后续增强；不要再把本文件中的“待修改文件清单”当作未完成清单。
+
+当前已落地的能力包括：
+
+- 本地与远程 PDF/文件存储中的备份文件管理；
+- gzip 与纯 SQL 格式；
+- 上传、下载、删除、创建及还原前自动备份；
+- 多数据库连接配置、连接测试和按连接管理备份；
+- 后台定时备份任务及备份保留清理；
+- 管理员权限和 `AUTH_ENABLED=false` 模式直通规则。
+
+现行实现入口：
+
+- `server/src/services/dbBackup.ts`
+- `server/src/services/dbBackupScheduler.ts`
+- `server/src/routes/adminDbBackups.ts`
+- `client/src/components/admin/DbBackup.tsx`
+- `client/src/api/client.ts`
 
 ## Context（背景）
 
